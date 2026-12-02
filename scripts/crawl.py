@@ -546,10 +546,7 @@ def scrape_all(target_artists, output_file="kpop_lyrics.csv", chart_file="charts
                 norm_name = normalize_artist(artist_name)
                 if not any(t in norm_name or norm_name in t for t in norm_targets):
                     continue
-
-            if artist_name.strip().upper() <= "Morning":
-                continue
-
+                
             print(f"\nCollecting: {artist_name}")
 
             if "/category/" in artist_url:
